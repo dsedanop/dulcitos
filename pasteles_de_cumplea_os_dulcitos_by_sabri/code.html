@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;family=Manrope:wght@300;400;500;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-primary-container": "#ffddc2",
+                    "surface-container-highest": "#e9e2d3",
+                    "outline-variant": "#d5c3b6",
+                    "on-secondary-fixed": "#221b00",
+                    "on-error-container": "#93000a",
+                    "surface-tint": "#835425",
+                    "primary-fixed": "#ffdcc1",
+                    "surface-variant": "#e9e2d3",
+                    "surface-container-high": "#efe7d9",
+                    "secondary-fixed": "#fbe278",
+                    "on-secondary": "#ffffff",
+                    "surface-container-lowest": "#ffffff",
+                    "tertiary-fixed": "#feddb3",
+                    "on-secondary-container": "#736200",
+                    "on-primary-fixed": "#2e1500",
+                    "inverse-primary": "#f9ba82",
+                    "secondary-fixed-dim": "#dec65f",
+                    "on-primary": "#ffffff",
+                    "outline": "#837469",
+                    "background": "#fff8ef",
+                    "inverse-on-surface": "#f8f0e1",
+                    "surface-container": "#f5edde",
+                    "on-surface-variant": "#51443a",
+                    "on-tertiary": "#ffffff",
+                    "primary": "#6f4315",
+                    "on-primary-fixed-variant": "#683d0f",
+                    "on-surface": "#1e1b13",
+                    "error": "#ba1a1a",
+                    "primary-fixed-dim": "#f9ba82",
+                    "surface-container-low": "#fbf3e4",
+                    "surface-bright": "#fff8ef",
+                    "on-tertiary-fixed-variant": "#584324",
+                    "tertiary": "#5f4929",
+                    "on-error": "#ffffff",
+                    "tertiary-fixed-dim": "#e1c299",
+                    "inverse-surface": "#343026",
+                    "surface": "#fff8ef",
+                    "primary-container": "#8b5a2b",
+                    "secondary": "#6e5d00",
+                    "on-secondary-fixed-variant": "#534600",
+                    "error-container": "#ffdad6",
+                    "surface-dim": "#e1d9cb",
+                    "secondary-container": "#f8df75",
+                    "tertiary-container": "#79613f",
+                    "on-tertiary-container": "#ffdeb4",
+                    "on-tertiary-fixed": "#281801",
+                    "on-background": "#1e1b13"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Plus Jakarta Sans"],
+                    "body": ["Manrope"],
+                    "label": ["Plus Jakarta Sans"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .editorial-grid {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 1.5rem;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body antialiased">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-[#fff8ef]/80 dark:bg-stone-950/80 backdrop-blur-xl transition-all duration-300 ease-in-out">
+<div class="flex justify-between items-center px-8 py-6 max-w-7xl mx-auto font-['Plus_Jakarta_Sans'] leading-relaxed">
+<div class="text-2xl font-bold tracking-tight text-[#6f4315] dark:text-[#f5edde]">Dulcitos by Sabri</div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="text-[#6f4315]/70 dark:text-[#f5edde]/70 hover:text-[#6f4315] dark:hover:text-white transition-colors" href="#">Inicio</a>
+<a class="text-[#6f4315]/70 dark:text-[#f5edde]/70 hover:text-[#6f4315] dark:hover:text-white transition-colors" href="#">Catálogo</a>
+<a class="text-[#6f4315] dark:text-white font-bold border-b-2 border-[#8b5a2b] pb-1" href="#">Pasteles de Cumpleaños</a>
+<a class="text-[#6f4315]/70 dark:text-[#f5edde]/70 hover:text-[#6f4315] dark:hover:text-white transition-colors" href="#">Contacto</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 hover:bg-[#f5edde]/50 dark:hover:bg-stone-800/50 rounded-full transition-all">
+<span class="material-symbols-outlined text-[#6f4315] dark:text-[#f5edde]">mail</span>
+</button>
+<button class="md:hidden p-2">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</nav>
+<main class="pt-32 px-6 max-w-7xl mx-auto">
+<!-- Hero Section: Editorial Style -->
+<header class="relative mb-24">
+<div class="max-w-3xl">
+<h1 class="text-5xl md:text-7xl font-headline font-extrabold text-primary mb-8 tracking-tight">
+                    Momentos que se <span class="italic font-normal">saborean</span>
+</h1>
+<p class="text-xl text-on-surface-variant leading-relaxed max-w-2xl mb-12">
+                    En Dulcitos by Sabri, cada pastel de cumpleaños es una obra única. Sin moldes repetidos, solo ingredientes nobles y un diseño artesanal pensado exclusivamente para tu celebración.
+                </p>
+</div>
+<!-- Floating Decorative Element -->
+<div class="absolute -top-10 -right-10 w-64 h-64 bg-secondary-container/30 rounded-full blur-3xl -z-10"></div>
+</header>
+<!-- Signature Component: Editorial Intro -->
+<section class="mb-32 flex flex-col md:flex-row gap-16 items-center">
+<div class="w-full md:w-1/2 relative">
+<div class="aspect-[4/5] rounded-xl overflow-hidden shadow-2xl rotate-2 hover:rotate-0 transition-transform duration-500">
+<img class="w-full h-full object-cover" data-alt="close-up of a minimalist artisanal birthday cake with smooth cream frosting and delicate dried flowers in a warm sunlit kitchen" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBf-aql7GcEDuByV_c0STBtG6GSBj1qht1tAKTOASgHuuagtXSaUnNuYIeur5AfxD2JXu7cD1EMhsZ-p4JZbik8-VLJ-WagH2a4FycvkP3AqIrEsztI9kpl_t8JH_mJ9ETpiRqPG3Ik5By_u2nDyGhKnWoSnohhXfhtP-aOJSEFtklmQGoUkOnvAPPVSlCrB5Z76aqGOsNoaFy--5N9I8OK78h5FFFcF7XPGojVzMT84j1oEHQDX1ptLr35_kLZ461YrJ8o8-Ajm3U9"/>
+</div>
+<div class="absolute -bottom-6 -left-6 bg-surface-container-highest p-8 rounded-lg shadow-xl max-w-xs">
+<span class="font-headline font-bold text-primary block mb-2 text-lg">Hecho por encargo</span>
+<p class="text-sm text-on-surface-variant italic">"La repostería lenta es el ingrediente secreto detrás de cada sonrisa."</p>
+</div>
+</div>
+<div class="w-full md:w-1/2 space-y-6">
+<h2 class="text-3xl font-headline font-bold text-primary">Tu visión, nuestra receta</h2>
+<p class="text-lg text-on-surface-variant">Cada tarta comienza con una conversación. Cuéntanos sobre la personalidad del cumpleañero, sus sabores favoritos y el estilo de la fiesta. Nosotros nos encargamos de materializarlo con harinas seleccionadas, frutas de temporada y decoraciones hechas a mano.</p>
+<div class="flex flex-wrap gap-3 pt-4">
+<span class="px-6 py-2 bg-secondary-fixed text-on-secondary-fixed rounded-full text-sm font-semibold uppercase tracking-wider">Artesanal</span>
+<span class="px-6 py-2 bg-tertiary-fixed text-on-tertiary-fixed-variant rounded-full text-sm font-semibold uppercase tracking-wider">Personalizado</span>
+<span class="px-6 py-2 bg-primary-fixed text-on-primary-fixed-variant rounded-full text-sm font-semibold uppercase tracking-wider">Premium</span>
+</div>
+</div>
+</section>
+<!-- Asymmetric Gallery (Bento Style) -->
+<section class="mb-32">
+<div class="flex justify-between items-end mb-12">
+<div>
+<h2 class="text-4xl font-headline font-bold text-primary mb-2">Galería de Inspiración</h2>
+<p class="text-on-surface-variant">Un vistazo a nuestras creaciones más recientes.</p>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+<!-- Large Vertical -->
+<div class="md:col-span-2 md:row-span-2 group relative overflow-hidden rounded-xl bg-surface-container-low">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="tall multi-layered celebration cake with pastel watercolor frosting and gold leaf accents on a marble stand" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC2gHus4MKwJsW1dnJUvK0b2XVnGLE71_yp09Ln_AswhH_C7vQBpbjPqoaRMMBP3S9-OeoobLDPddKUCH48_W35AeNP48DO7YJkk2xno8gRTXTuyVZkDSBjc9fFNxHxtoIxFCD8acg6lC8qXUya-DyI2W-l4axT9zglFwynMUmrLIyMzcGCJyKPf4g0x9wtFI6Kxw0QHo8Go22mwQ-1GhHeNEzKgSwdwDi8TcezffO80iFMId4hLZROEpeQsz7Eoa4ASHXZY_D1mknk"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-8">
+<span class="text-white font-headline text-2xl font-bold">Pasteles de Pisos</span>
+</div>
+</div>
+<!-- Small Square -->
+<div class="group relative overflow-hidden rounded-xl bg-surface-container-low aspect-square">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="vintage style heart shaped cake with intricate piped cream ruffles and small red cherries on top" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCPedIFRXvwtnCdHEb-WEr2YiYLBJSsBzDk2aQnZRRnunadMfy-BFBSVEzxCTLjq-8M8rAX5dG9nxHEHrIy883Q4KKwlteaUeH4t0xBLQnr2ehs7MX225_POX5tTXAnJsBIb7hcucGRbb9O_ErYzWiaF47klllPz28h2rAWrMosqtUYUdAP0HaGLLEPyeg5HCz80nueHMghZSVJCRjfoKjanbTAlH54UjaA7A3oKN9rryC9FU_0iDAEr_ptvzLjyp7kMbFDbd7Ns2qa"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
+<span class="text-white font-headline text-lg font-bold">Vintage Heart</span>
+</div>
+</div>
+<!-- Horizontal -->
+<div class="group relative overflow-hidden rounded-xl bg-surface-container-low md:col-span-1">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="rustic chocolate birthday cake topped with fresh raspberries and dark chocolate shavings on a wooden table" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAzD5NQ7L_jExKueTBjVzqnhg5HsA5tycQhQ0mVTD67V75pHqcct1uXl5gWIIt0kQ9hNrRjnZtPLFdqXF01-6YyVtu7vHG7iGhrAQcMOPPuX2YvYULLvH5VQ1C5ON8Colwr9S5KTX0vqU6nc01Z8EZjbignuGcBh5rJuH2Qrt-b_chQ3CMIP8DDhqaL7dM1J_MlR8aYvRzo0GenHb5D9EixAT0Gez-UfcLyt_yhw_o5gldhb9ycZEpL02DfboexsX3zsDUcBhTeIr_1"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
+<span class="text-white font-headline text-lg font-bold">Clásicos de Chocolate</span>
+</div>
+</div>
+<!-- Another Square -->
+<div class="group relative overflow-hidden rounded-xl bg-surface-container-low aspect-square md:col-span-2">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="vibrant children's birthday cake with colorful organic sprinkles and a handmade clay-style cake topper" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLIuQouMkMPvPY8bPytAa9P71jKFQlJcngpVEUMONQmOxmzVq9HxUCYZA-DIsWBjeYeApqxjVJ2FR03oPPBQM1pO0KPnN7A634fKpRl_xavmBV6zXujbC1fj8GGGDOriRAqTdEqTUaHaI6wNk2hUwx-HoON4ZRdmquZNNhpk-95FdGBhacmM9LBrF5i4P6CpOvtDBawpSnBfTb1RNGFA_n5bofTh34d5EWYN2X9Wsm-8w6mM3KHDwP67lL9DUotcj6gnX8_G-s0Gye"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-8">
+<span class="text-white font-headline text-2xl font-bold">Diseños Infantiles</span>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="bg-surface-container rounded-xl p-12 md:p-24 text-center relative overflow-hidden mb-20">
+<div class="absolute top-0 right-0 w-96 h-96 bg-primary/5 rounded-full -mr-48 -mt-48 blur-3xl"></div>
+<div class="absolute bottom-0 left-0 w-96 h-96 bg-secondary-container/10 rounded-full -ml-48 -mb-48 blur-3xl"></div>
+<div class="relative z-10 max-w-2xl mx-auto">
+<span class="text-primary font-headline font-bold uppercase tracking-[0.2em] mb-6 block">Empecemos a hornear</span>
+<h2 class="text-4xl md:text-5xl font-headline font-extrabold text-primary mb-8 leading-tight">¿Tienes un diseño en mente para tu próximo cumpleaños?</h2>
+<p class="text-on-surface-variant text-lg mb-12">
+                    Cada pedido requiere un mínimo de 7 días de antelación para asegurar que cada detalle sea perfecto. Escríbenos para consultar disponibilidad y diseño.
+                </p>
+<a class="inline-flex items-center justify-center px-10 py-5 bg-primary text-on-primary rounded-full font-bold text-lg hover:bg-primary-container transition-all shadow-lg hover:shadow-xl group" href="#">
+                    Contactar ahora
+                    <span class="material-symbols-outlined ml-2 transition-transform group-hover:translate-x-1">arrow_forward</span>
+</a>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full rounded-t-[3rem] mt-20 bg-[#f5edde] dark:bg-stone-900">
+<div class="flex flex-col md:flex-row justify-between items-center px-12 py-16 gap-8 w-full font-['Manrope'] text-sm uppercase tracking-widest text-[#6f4315] dark:text-[#f5edde]">
+<div class="text-lg font-semibold text-[#6f4315]">Dulcitos by Sabri</div>
+<div class="flex gap-8">
+<a class="text-[#6f4315]/60 dark:text-[#f5edde]/60 hover:text-[#8b5a2b] transition-colors" href="#">Instagram</a>
+<a class="text-[#6f4315]/60 dark:text-[#f5edde]/60 hover:text-[#8b5a2b] transition-colors" href="#">WhatsApp</a>
+<a class="text-[#6f4315]/60 dark:text-[#f5edde]/60 hover:text-[#8b5a2b] transition-colors" href="#">Ubicación</a>
+</div>
+<div class="text-center md:text-right normal-case tracking-normal">
+                © Dulcitos by Sabri - Repostería Artesanal Hecha a Mano
+            </div>
+</div>
+</footer>
+</body></html>
