@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Manrope:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-primary-container": "#ffddc2",
+                    "surface-container-highest": "#e9e2d3",
+                    "outline-variant": "#d5c3b6",
+                    "on-secondary-fixed": "#221b00",
+                    "on-error-container": "#93000a",
+                    "surface-tint": "#835425",
+                    "primary-fixed": "#ffdcc1",
+                    "surface-variant": "#e9e2d3",
+                    "surface-container-high": "#efe7d9",
+                    "secondary-fixed": "#fbe278",
+                    "on-secondary": "#ffffff",
+                    "surface-container-lowest": "#ffffff",
+                    "tertiary-fixed": "#feddb3",
+                    "on-secondary-container": "#736200",
+                    "on-primary-fixed": "#2e1500",
+                    "inverse-primary": "#f9ba82",
+                    "secondary-fixed-dim": "#dec65f",
+                    "on-primary": "#ffffff",
+                    "outline": "#837469",
+                    "background": "#fff8ef",
+                    "inverse-on-surface": "#f8f0e1",
+                    "surface-container": "#f5edde",
+                    "on-surface-variant": "#51443a",
+                    "on-tertiary": "#ffffff",
+                    "primary": "#6f4315",
+                    "on-primary-fixed-variant": "#683d0f",
+                    "on-surface": "#1e1b13",
+                    "error": "#ba1a1a",
+                    "primary-fixed-dim": "#f9ba82",
+                    "surface-container-low": "#fbf3e4",
+                    "surface-bright": "#fff8ef",
+                    "on-tertiary-fixed-variant": "#584324",
+                    "tertiary": "#5f4929",
+                    "on-error": "#ffffff",
+                    "tertiary-fixed-dim": "#e1c299",
+                    "inverse-surface": "#343026",
+                    "surface": "#fff8ef",
+                    "primary-container": "#8b5a2b",
+                    "secondary": "#6e5d00",
+                    "on-secondary-fixed-variant": "#534600",
+                    "error-container": "#ffdad6",
+                    "surface-dim": "#e1d9cb",
+                    "secondary-container": "#f8df75",
+                    "tertiary-container": "#79613f",
+                    "on-tertiary-container": "#ffdeb4",
+                    "on-tertiary-fixed": "#281801",
+                    "on-background": "#1e1b13"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Plus Jakarta Sans"],
+                    "body": ["Manrope"],
+                    "label": ["Plus Jakarta Sans"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      body {
+        font-family: 'Manrope', sans-serif;
+        background-color: #fff8ef;
+        color: #1e1b13;
+      }
+      h1, h2, h3 {
+        font-family: 'Plus Jakarta Sans', sans-serif;
+      }
+    </style>
+</head>
+<body class="bg-background text-on-background">
+<!-- Top Navigation Bar -->
+<nav class="fixed top-0 w-full z-50 bg-[#fff8ef]/80 dark:bg-stone-950/80 backdrop-blur-xl">
+<div class="flex justify-between items-center px-8 py-6 max-w-7xl mx-auto">
+<div class="text-2xl font-bold tracking-tight text-[#6f4315] dark:text-[#f5edde]">Dulcitos by Sabri</div>
+<!-- Desktop Links -->
+<div class="hidden md:flex items-center gap-8">
+<a class="text-[#6f4315]/70 dark:text-[#f5edde]/70 hover:text-[#6f4315] dark:hover:text-white transition-colors" href="#">Inicio</a>
+<a class="text-[#6f4315] dark:text-white font-bold border-b-2 border-[#8b5a2b] pb-1" href="#">Catálogo</a>
+<a class="text-[#6f4315]/70 dark:text-[#f5edde]/70 hover:text-[#6f4315] dark:hover:text-white transition-colors" href="#">Pasteles de Cumpleaños</a>
+<a class="text-[#6f4315]/70 dark:text-[#f5edde]/70 hover:text-[#6f4315] dark:hover:text-white transition-colors" href="#">Contacto</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 hover:bg-[#f5edde]/50 dark:hover:bg-stone-800/50 rounded-full transition-all text-[#6f4315]">
+<span class="material-symbols-outlined" data-icon="mail">mail</span>
+</button>
+</div>
+</div>
+</nav>
+<!-- Hero Section / Editorial Header -->
+<header class="pt-40 pb-20 px-8 max-w-7xl mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-end">
+<div class="md:col-span-7">
+<h1 class="text-6xl md:text-8xl font-extrabold tracking-tighter text-primary leading-[0.9] mb-6">
+                    El Arte del <br/><span class="italic font-normal">Dulzura</span> Artesanal
+                </h1>
+<p class="text-xl text-on-surface-variant max-w-md font-body leading-relaxed">
+                    Explora nuestra selección de repostería hecha a mano, donde cada ingrediente cuenta una historia de tradición y cuidado.
+                </p>
+</div>
+<div class="md:col-span-5 flex justify-end">
+<div class="w-full h-64 md:h-80 rounded-xl overflow-hidden shadow-sm bg-surface-container-highest">
+<img alt="Repostería Artesanal" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700" data-alt="Close-up of artisan cookies and powdered sugar on a rustic wooden table with soft morning light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDcGEhmNgnkq_6a0OtQHVujE57hDi4x0VCTbgx0d0xj7j_SAjbVLhu2odA3FahBO5oAA9ISEKjlYUnKoszii4np_Tm4aM4YLP28shpUSi_KYvNrc54iuJj_5FcLYPbQlble0HW8_HLUMTB4Qh2X3FJ36FDASigUuyjER7qSU_KRjw4tGPppHdeONW5_0QcgBaP7Hk2oPhfVZfFlTvE7peMhYjEWSoUHNUOodVQA6JdVORXMGYBxY6X7_39QsL_DPSG_G-LqhyatudPl"/>
+</div>
+</div>
+</div>
+</header>
+<main class="max-w-7xl mx-auto px-8">
+<!-- Section: Alfajores de Maicena -->
+<section class="mb-32">
+<div class="flex items-baseline gap-4 mb-12">
+<span class="text-xs font-bold uppercase tracking-[0.3em] text-outline">Sección 01</span>
+<h2 class="text-4xl font-bold text-primary">Alfajores de Maicena</h2>
+<div class="flex-grow h-[1px] bg-outline-variant/30 ml-4"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+<!-- Card 1: Traditional -->
+<a class="group block" href="#">
+<div class="relative overflow-visible mb-6">
+<div class="aspect-[4/5] bg-surface-container rounded-lg overflow-hidden">
+<img alt="Alfajor Clásico" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Traditional Argentinian alfajores de maicena with dulce de leche and coconut on a minimalist white ceramic plate" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCXZ1TeMlv3WkBs25M0qjvG8DULCFTKlzYLD07IrcYQ2Ph2GDbuKMr2ynykDSom8Xifud9bqygnWY9hAz2y87vJbomxP36IzESc3CbIYHiiRg4LPrPE4fLGn5p0hWPQqw9FG2iwmFoCqyL2-ha9WJUYM5RAK2xoenBdmp8jv5SNDtsnwFJyo2pF5ER9Uo45Syky4cpdo2KXroSfbB41eAYGoDYeTnRV2khNDsE76FqQOMPftDqTcAbjLgFvFbfpzgV_OUR4stwrDcCa"/>
+</div>
+<div class="absolute -bottom-4 -right-4 bg-secondary-container text-on-secondary-container px-4 py-2 rounded-full text-xs font-bold tracking-widest uppercase shadow-sm">
+                            Best Seller
+                        </div>
+</div>
+<h3 class="text-2xl font-bold text-on-surface mb-2">Clásicos de Maicena</h3>
+<p class="text-on-surface-variant font-body">Suavidad extrema que se deshace en la boca, rellenos con el más puro dulce de leche y lluvia de coco.</p>
+</a>
+<!-- Card 2: Mini -->
+<a class="group block md:mt-20" href="#">
+<div class="relative overflow-visible mb-6">
+<div class="aspect-[4/5] bg-surface-container-high rounded-lg overflow-hidden">
+<img alt="Mini Alfajores" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Close-up of small bite-sized butter cookies with golden brown edges on an editorial style background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAkZ7ib1UOueyAV3kYeLJcjoZDLPtFSGpRqSX5AtIMIVk5x43MtdYhb5IdQ6hsttWZVK7B2kVjFn1HiuQtZVTim-WHw7Wu_FhGflWVUSxEz5fJF7a19_K-AOFFtNnMng8HUxO95aRSKprbnQCXACmFZmA8JtvU-vMVG0n_IERIC8sRi1H1c-mKIUUPDfCAIZ98cXBtoMDO7WshFoUebkn-OGE3oriBdH8c2KjhJjKGFhyb4gjh8Bj1KoQrXldgTWp0UdCd6Tc7W5N2T"/>
+</div>
+</div>
+<h3 class="text-2xl font-bold text-on-surface mb-2">Mini Tentaciones</h3>
+<p class="text-on-surface-variant font-body">La medida justa para compartir. Pequeños bocados de felicidad artesanal.</p>
+</a>
+<!-- Card 3: Especial -->
+<a class="group block" href="#">
+<div class="relative overflow-visible mb-6">
+<div class="aspect-[4/5] bg-surface-container rounded-lg overflow-hidden">
+<img alt="Alfajor Nuez" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Artisanal cookies with nuts and chocolate drizzle, editorial lighting, warm tones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCGU2rOQBSp5Uv3AWnY9nUohwvgE3c1dXzAU4JnoDI-CGasBbzz7uNmgedJcXyfp6Y1RLX8HvdP9Q_4ppd3kd0yJ-EfSjxn00lgVA2Z6tCfrTx3c1G5nXF2t0vGXvUVry-XLdW3Yi0KqzqSBkp3eeFeGQZEZnM_q1Zs3xUjGq2yfPQMDPdlJhyojOe3uzUou-Rn5P7zCCk4dW9WFwj47XSN8g7lsXx0osP1SkenrRiTPlbh71txij1pW22vHpvYZx02iw2dQ2A_tYgu"/>
+</div>
+</div>
+<h3 class="text-2xl font-bold text-on-surface mb-2">Maicena &amp; Nuez</h3>
+<p class="text-on-surface-variant font-body">Un giro sofisticado a la receta tradicional con trozos de nueces seleccionadas en la masa.</p>
+</a>
+</div>
+</section>
+<!-- Section: Otros Dulces - Bento Style -->
+<section class="mb-32">
+<div class="flex items-baseline gap-4 mb-12">
+<span class="text-xs font-bold uppercase tracking-[0.3em] text-outline">Sección 02</span>
+<h2 class="text-4xl font-bold text-primary">Otros Dulces</h2>
+<div class="flex-grow h-[1px] bg-outline-variant/30 ml-4"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6 auto-rows-[300px]">
+<!-- Pionono (Big Vertical) -->
+<div class="md:col-span-4 md:row-span-2 group relative rounded-xl overflow-hidden bg-surface-container-low">
+<img alt="Pionono" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Sponge cake roll filled with cream and strawberries, elegant presentation, soft daylight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCLHP-QRd-IVO1ywmMJzSxpG2YBMqA6aA4FlLmBgLHV0Wk6q6attL5phSSoLpLC-p-vjjTnBYw7-iwAJTm4nrYU7q_EI2JXJmJaNhmg9mtTosFCslCf48SkajUn54sXb45MM2oAM-7p_AZpypeWJxnJj86FUZMRMP2DTKL20CHafE0XouPt4Iy-U6KxQsFS7bYDug5dOeMp__qUiqRAW7oCOhYDYbSgofigOowB-AP4xoDGiFmaWqH7rUXLmx_t4ZILkWMfz1jQR-tg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/60 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-8">
+<h3 class="text-3xl font-bold text-white mb-2">Pionono</h3>
+<p class="text-on-primary-container font-body text-sm opacity-90">Masa suave y esponjosa, el alma de nuestras meriendas.</p>
+<a class="mt-4 inline-flex items-center gap-2 text-white font-bold text-xs uppercase tracking-widest" href="#">
+                            Ver detalle <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Lemon Pie (Wide Horizontal) -->
+<div class="md:col-span-8 md:row-span-1 group relative rounded-xl overflow-hidden bg-surface-container">
+<img alt="Lemon Pie" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Beautiful lemon meringue pie with toasted peaks, bright citrus vibes, professional food photography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuABv3fYr1KIyTSuxl7D-sRgBkYiiJyyA4J1KWxQyVjhK0gHaMiCWYTC4-PuY0Mh4KSb0GXBAIq6d64L3xSbKh5bH2Gf43QkzjTJXd8M9nzq25uDnxANiacYzHhqsX7rLCsV23izNY5zcWgtJZ69ks5E4HKjPo4pnYDs0La99W-HYcV6eRDq4onxCtTnd9kc7hVOThfbrJxe5UNtgYSFQ3hq4DxdT2LpWPTR75ZZi-5j5Zd3m9wZ9jsprGGBRkD1vi-tQOdXbq-k9ZtQ"/>
+<div class="absolute inset-0 bg-white/10 group-hover:bg-transparent transition-colors"></div>
+<div class="absolute top-6 left-6">
+<span class="bg-surface-bright px-3 py-1 rounded-full text-xs font-bold text-primary uppercase">Cítrico</span>
+</div>
+<div class="absolute bottom-6 right-6 text-right">
+<h3 class="text-3xl font-bold text-primary mb-1">Lemon Pie</h3>
+<p class="text-primary/70 font-body text-sm">El equilibrio perfecto entre acidez y dulzura.</p>
+</div>
+</div>
+<!-- Chocotorta (Square) -->
+<div class="md:col-span-4 md:row-span-1 group relative rounded-xl overflow-hidden bg-surface-container-highest">
+<img alt="Chocotorta" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Layered chocolate cookie cake with dulce de leche cream, rich textures, decadent mood" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB2qXqkk-kIRFJ0dYsfn99K2fVTAkRakZ5U8Or0yu9tS4lcPLwlZg8QOj7eHfq1rTuC-9h6rf05L-Rb0hXuexk8S0FcVBDxvzjKUOejActOQlGq_1oFqxsXwAN_Mk6MfpxXfsYfZUNrr_-4VAFqOMnmxSqlP2uAWZItu07NH10mNxz_ZUUN4OJEKgyfYRyS1Sti3ZMF5r3djy-Wd_CWhf_QPOqumInGJiPtokjwIhKaEyggpVVFY2oChtKd4pleb5UdvJ8PvTB20sXd"/>
+<div class="absolute inset-0 flex flex-col justify-end p-6 bg-primary/20">
+<h3 class="text-2xl font-bold text-white">Chocotorta</h3>
+</div>
+</div>
+<!-- Merengue (Square) -->
+<div class="md:col-span-4 md:row-span-1 group relative rounded-xl overflow-hidden bg-surface-container-low">
+<img alt="Merengue" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Crispy white meringue nests with soft peaks on a light linen surface, airy and elegant" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC-bIEwPQbiZCGv8XeXFKYfqqDVJDfV-q_apX3tmanb4NXtn56ymp6dZ02n-e2zqL3Kf3OH7nKugLGbwpxPSTOCUyoPXWVsXJP4jTVfkVTPbUT1Pa2-H7v3qd2KtuQtF3hrCEmwmko7gc1jwO-hM2eLkxtg4oob2QaJDyd6DOjESFP_JgpkWYl4wKbJ9Nov7XK_sgoH5K4DawzgZC_ndu_MEMnVT0hzzs5_AQtLi6HxX05eCIGTCFE4ZSRLEto2GREClyCGyEr3K_Gv"/>
+<div class="absolute inset-0 flex flex-col justify-end p-6">
+<h3 class="text-2xl font-bold text-primary">Merengues</h3>
+<p class="text-primary/60 text-xs font-body uppercase tracking-tighter">Hechos con amor</p>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-20 bg-surface-container rounded-xl flex flex-col items-center text-center px-8">
+<h2 class="text-4xl font-bold text-primary mb-4">¿Tenés un evento especial?</h2>
+<p class="text-on-surface-variant max-w-lg mb-8 font-body">Diseñamos propuestas personalizadas para que el dulzor sea el protagonista de tu celebración.</p>
+<a class="bg-primary text-on-primary px-10 py-4 rounded-full font-bold hover:opacity-90 transition-opacity" href="#">
+                Consultar Disponibilidad
+            </a>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full rounded-t-[3rem] mt-20 bg-[#f5edde] dark:bg-stone-900">
+<div class="flex flex-col md:flex-row justify-between items-center px-12 py-16 gap-8 w-full">
+<div class="text-lg font-semibold text-[#6f4315]">Dulcitos by Sabri</div>
+<div class="flex flex-col md:flex-row gap-8 items-center">
+<div class="flex gap-6 font-['Manrope'] text-sm uppercase tracking-widest">
+<a class="text-[#6f4315]/60 dark:text-[#f5edde]/60 hover:text-[#8b5a2b] transition-colors" href="#">Instagram</a>
+<a class="text-[#6f4315]/60 dark:text-[#f5edde]/60 hover:text-[#8b5a2b] transition-colors" href="#">WhatsApp</a>
+<a class="text-[#6f4315]/60 dark:text-[#f5edde]/60 hover:text-[#8b5a2b] transition-colors" href="#">Ubicación</a>
+</div>
+</div>
+<div class="font-['Manrope'] text-sm uppercase tracking-widest text-[#6f4315]/60 dark:text-[#f5edde]/60">
+                © Dulcitos by Sabri - Repostería Artesanal Hecha a Mano
+            </div>
+</div>
+</footer>
+</body></html>
